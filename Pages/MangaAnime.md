@@ -10,7 +10,7 @@
 |[anidex.info](https://anidex.info/)|[![anidex.info](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanidex.info)](https://anidex.info/)|-|🇬🇧|
 |[anime-loads.org](https://anime-loads.org/)|[![anime-loads.org](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanime-loads.org)](https://anime-loads.org/)|-|🇩🇪|
 |[animeout.xyz](https://animeout.xyz/)|[![animeout.xyz](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanimeout.xyz)](https://animeout.xyz/)|-|🇬🇧|
-|[animes.so](https://animes.so/)|[![animes.so](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanimes.so)](https://animes.so/)|-|🇩🇪|
+|[animes.so](https://animes.so/)|[![animes.so](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanimes.so)](https://animes.so/)|⚠️ Seems to be offline. Reasons are unknown.|🇩🇪|
 |[animetosho.org](https://animetosho.org/)|[![animetosho.org](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanimetosho.org)](https://animetosho.org/)|-|🇬🇧|
 |[anirena.com](https://anirena.com/)|[![anirena.com](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanirena.com)](https://anirena.com/)|-|🇬🇧|
 |[asnet.pw](https://asnet.pw/)|[![asnet.pw](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fasnet.pw)](https://asnet.pw/)|-|🇬🇧|
