@@ -14,6 +14,7 @@
 |[animetosho.org](https://animetosho.org/)|[![animetosho.org](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanimetosho.org)](https://animetosho.org/)|-|🇬🇧|
 |[anirena.com](https://anirena.com/)|[![anirena.com](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanirena.com)](https://anirena.com/)|-|🇬🇧|
 |[asnet.pw](https://asnet.pw/)|[![asnet.pw](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fasnet.pw)](https://asnet.pw/)|-|🇬🇧|
+|[animelok.to](https://animelok.to/)|[![Animelok.to](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanicloud.domains)](https://animelok.to/)|-|🇮🇳|
 |[bangumi.moe](https://bangumi.moe/)|[![bangumi.moe](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fbangumi.moe)](https://bangumi.moe/)|-|🇨🇳|
 |[bittorrent.am](http://bittorrent.am/)|[![bittorrent.am](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=http%3A%2F%2Fbittorrent.am)](http://bittorrent.am/)|-|🇬🇧|
 |[bt.acg.gg](https://bt.acg.gg/)|[![bt.acg.gg](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fbt.acg.gg)](https://bt.acg.gg/)|⚠️ Seems to be offline. Reasons are unknown.|❓|
