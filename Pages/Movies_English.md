@@ -2,6 +2,7 @@
 
 |Website|Status|Remark|Main language|
 |-|-|-|-|
+|[123movies.direct](https://123movies.direct/)|[![123movies.direct](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2F123movies.direct)](https://123movies.direct/)|Free HD streaming with 550K+ movies and 90K+ TV shows.|🇬🇧|
 |[1movies.best](https://1movies.best/)|[![1movies.best](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2F1movies.best)](https://1movies.best/)|⚠️ Seems to be offline. Reasons are unknown.|❓|
 |[1movies.is](https://1movies.is/)|[![1movies.is](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2F1movies.is)](https://1movies.is/)|-|🇬🇧|
 |[1movies.life](https://1movies.life/)|[![1movies.life](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2F1movies.life)](https://1movies.life/)|-|🇬🇧|
