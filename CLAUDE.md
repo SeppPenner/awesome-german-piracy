@@ -8,7 +8,7 @@ small .NET console tool that keeps the list sorted. The list is the product, the
 - `README.md`: the index page, with the all-contributors section and the links to the category pages.
 - `Pages/*.md`: one Markdown page per category (movies, music, eBooks, ...). `Links.md` is the flat
   link list.
-- `LinkSorter/`: the helper. `LinkSorter/src/LinkSorter/LinkSorter.csproj` is a `net9.0` console app
+- `LinkSorter/`: the helper. `LinkSorter/src/LinkSorter/LinkSorter.csproj` is a `net11.0` console app
   (`OutputType` `Exe`) that sorts the links in the `Pages` folder. `LinkSorter/Setup/` is its Inno
   Setup installer. `Binary/` holds the prebuilt `LinkSorter.exe` and `SortAllLinks.bat`.
 - There are two changelogs: `Changelog.md` for the list, `LinkSorter/Changelog.md` for the tool.
