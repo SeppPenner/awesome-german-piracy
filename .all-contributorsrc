@@ -107,6 +107,24 @@
         "doc",
         "code"
       ]
+    },
+    {
+      "login": "mdPlusPlus",
+      "name": "mdPlusPlus",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9272131?v=4",
+      "profile": "https://github.com/mdPlusPlus",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "UsernameNotFound000",
+      "name": "UsernameNotFound000",
+      "avatar_url": "https://avatars.githubusercontent.com/u/241790023?v=4",
+      "profile": "https://github.com/UsernameNotFound000",
+      "contributions": [
+        "code"
+      ]
     }
   ],
   "contributorsPerLine": 7,
