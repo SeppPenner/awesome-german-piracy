@@ -1,6 +1,6 @@
 # Awesome German piracy [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-12-orange.svg?style=flat-square)](#contributors-)
+[![All Contributors](https://img.shields.io/badge/all_contributors-13-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
 > A curated list of (not only) German piracy sites!
@@ -83,6 +83,7 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/mdPlusPlus"><img src="https://avatars.githubusercontent.com/u/9272131?v=4?s=100" width="100px;" alt="mdPlusPlus"/><br /><sub><b>mdPlusPlus</b></sub></a><br /><a href="https://github.com/SeppPenner/awesome-german-piracy/commits?author=mdPlusPlus" title="Code">💻</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/UsernameNotFound000"><img src="https://avatars.githubusercontent.com/u/241790023?v=4?s=100" width="100px;" alt="UsernameNotFound000"/><br /><sub><b>UsernameNotFound000</b></sub></a><br /><a href="https://github.com/SeppPenner/awesome-german-piracy/commits?author=UsernameNotFound000" title="Code">💻</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://vivyv.com/"><img src="https://avatars.githubusercontent.com/u/302487670?v=4?s=100" width="100px;" alt="vivy"/><br /><sub><b>vivy</b></sub></a><br /><a href="https://github.com/SeppPenner/awesome-german-piracy/commits?author=khk11030808-cmd" title="Documentation">📖</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/kdesaFX"><img src="https://avatars.githubusercontent.com/u/285884468?v=4?s=100" width="100px;" alt="kdesa"/><br /><sub><b>kdesa</b></sub></a><br /><a href="https://github.com/SeppPenner/awesome-german-piracy/commits?author=kdesaFX" title="Documentation">📖</a></td>
     </tr>
   </tbody>
 </table>
