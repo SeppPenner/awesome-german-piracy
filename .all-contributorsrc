@@ -125,6 +125,15 @@
       "contributions": [
         "code"
       ]
+    },
+    {
+      "login": "khk11030808-cmd",
+      "name": "vivy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/302487670?v=4",
+      "profile": "https://vivyv.com/",
+      "contributions": [
+        "doc"
+      ]
     }
   ],
   "contributorsPerLine": 7,
