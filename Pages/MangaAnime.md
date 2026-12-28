@@ -11,7 +11,6 @@
 |[anime-loads.org](https://anime-loads.org/)|[![anime-loads.org](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanime-loads.org)](https://anime-loads.org/)|-|🇩🇪|
 |[animelok.to](https://animelok.to/)|[![animelok.to](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanimelok.to)](https://animelok.to/)|-|🇮🇳|
 |[animeout.xyz](https://animeout.xyz/)|[![animeout.xyz](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanimeout.xyz)](https://animeout.xyz/)|-|🇬🇧|
-|[animes.so](https://animes.so/)|[![animes.so](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanimes.so)](https://animes.so/)|-|🇩🇪|
 |[animetosho.org](https://animetosho.org/)|[![animetosho.org](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanimetosho.org)](https://animetosho.org/)|-|🇬🇧|
 |[anirena.com](https://anirena.com/)|[![anirena.com](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanirena.com)](https://anirena.com/)|-|🇬🇧|
 |[asnet.pw](https://asnet.pw/)|[![asnet.pw](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fasnet.pw)](https://asnet.pw/)|-|🇬🇧|
