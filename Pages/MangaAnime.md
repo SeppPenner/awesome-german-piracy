@@ -9,6 +9,7 @@
 |[anicloud.io](https://anicloud.io/)|[![anicloud.io](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanicloud.io)](https://anicloud.io/)|-|🇩🇪|
 |[anidex.info](https://anidex.info/)|[![anidex.info](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanidex.info)](https://anidex.info/)|-|🇬🇧|
 |[anime-loads.org](https://anime-loads.org/)|[![anime-loads.org](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanime-loads.org)](https://anime-loads.org/)|-|🇩🇪|
+|[animelok.to](https://animelok.to/)|[![animelok.to](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanimelok.to)](https://animelok.to/)|-|🇮🇳|
 |[animeout.xyz](https://animeout.xyz/)|[![animeout.xyz](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanimeout.xyz)](https://animeout.xyz/)|-|🇬🇧|
 |[animes.so](https://animes.so/)|[![animes.so](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanimes.so)](https://animes.so/)|-|🇩🇪|
 |[animetosho.org](https://animetosho.org/)|[![animetosho.org](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fanimetosho.org)](https://animetosho.org/)|-|🇬🇧|
